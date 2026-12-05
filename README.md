@@ -7,7 +7,7 @@
 
 - 👨‍💻 All of my projects are available at [https://samarthi.github.io](https://samarthi.github.io)
 
-- Here's my (resume)[https://github.com/Samarthi/Samarthi/samarthi_lahiri_resume.pdf].
+- Here's my [resume](https://github.com/Samarthi/Samarthi/blob/main/samarthi_lahiri_resume.pdf) if you're looking for a detailed record of my work experience.
 
 - 💬 Ask me about **Game Engines, Deep Learning or Databases**. I am equally interested in all of these and have a tough time choosing between the three.
 
